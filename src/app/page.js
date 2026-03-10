@@ -778,12 +778,12 @@ export default function Home() {
               <div className="section-divider" />
               <div className="courses-grid">
                 {[
-                  { category: 'Beautician', title: 'Beautician Training', desc: 'Comprehensive skin and hair care', img: '/images/course_tailoring_new.png' },
-                  { category: 'Makeup', title: 'Makeup Training', desc: 'Professional bridal and event makeup', img: '/images/course_saree_new.png' },
+                  { category: 'Beautician', title: 'Beautician Training', desc: 'Comprehensive skin and hair care', img: '/images/beautician-training-user.jpg' },
+                  { category: 'Makeup', title: 'Makeup Training', desc: 'Professional bridal and event makeup', img: '/images/makeup-training-user.jpg' },
                   { category: 'Tailoring', title: 'Tailoring Training (Blouse Only)', desc: 'Specialized blouse stitching techniques', img: '/images/course_makeup_new.png' },
                   { category: 'Saree', title: 'Saree Draping Training', desc: 'Professional saree folding and styling', img: '/images/course_beautician_new.png' },
                   { category: 'Aari Work', title: 'Aari Work Training', desc: 'Traditional hand embroidery and blouse design', img: '/images/course_aari_new.jpg' },
-                  { category: 'Tattoo Arts', title: 'Tattoo Training', desc: 'Permanent body art and tattooing skills', img: '/images/course_tattoo_new.png' },
+                  { category: 'Tattoo Arts', title: 'Tattoo Training', desc: 'Permanent body art and tattooing skills', img: '/images/tattoo-training-user.jpg' },
                 ].map((course, i) => (
                   <div className="course-card fade-in" key={i} style={{ transitionDelay: `${i * 0.1}s` }}>
                     <div className="course-img" style={{ backgroundImage: `url(${course.img})` }}></div>
