@@ -15,7 +15,7 @@ const lato = Lato({
 });
 
 export const metadata = {
-  metadataBase: new URL('https://kamalibeautyparlour.com'),
+  metadataBase: new URL('https://kamali-beauty-parlour.vercel.app'),
   title: 'Kamali Beauty Parlour & Academy | Thiruthuraipoondi',
   description:
     'Premium beauty services, bridal makeup, hair styling, and professional beauty academy in Thiruthuraipoondi, Tamil Nadu. Book your appointment today!',

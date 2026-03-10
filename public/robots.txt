@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kamalibeautyparlour.com/sitemap.xml
+Sitemap: https://kamali-beauty-parlour.vercel.app/sitemap.xml
